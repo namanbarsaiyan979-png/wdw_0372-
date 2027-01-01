@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop electronics, fashion, home essentials and more at ShopKart.">
+  <title>ShopKart | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <a class="brand" href="#" aria-label="ShopKart home">
+        <img src="images/logo.png" alt="ShopKart logo">
+      </a>
+      <div class="delivery">
+        <span class="muted">Deliver to</span>
+        <strong>India</strong>
+      </div>
+      <form class="search" action="#" method="get" role="search">
+        <label class="sr-only" for="search">Search products</label>
+        <select aria-label="Product category" name="category">
+          <option>All</option><option>Electronics</option><option>Fashion</option><option>Home</option>
+        </select>
+        <input id="search" type="search" name="q" placeholder="Search for products, brands and more">
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+      <a class="top-link account" href="#"><span class="muted">Hello, sign in</span><strong>Account</strong></a>
+      <a class="top-link orders" href="#"><span class="muted">Your</span><strong>Orders</strong></a>
+      <a class="cart" href="#"><span aria-hidden="true">🛒</span> Cart</a>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#">☰ All</a><a href="#deals">Today's Deals</a><a href="#electronics">Electronics</a>
+      <a href="#fashion">Fashion</a><a href="#home">Home & Kitchen</a><a href="#offers">Offers</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="offers">
+      <div class="hero-content">
+        <p class="eyebrow">THE BIG SHOPPING EVENT</p>
+        <h1>Good deals.<br>Great everyday finds.</h1>
+        <p>Explore your favourites at prices you'll love.</p>
+        <a class="primary-btn" href="#products">Shop now <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div><div class="art-card">SALE<br><b>UP TO<br>50% OFF</b></div>
+        <div class="art-tag">NEW<br>ARRIVALS</div>
+      </div>
+    </section>
+
+    <section class="categories section-wrap">
+      <div class="section-heading"><h2>Shop by category</h2><a href="#products">Explore all →</a></div>
+      <div class="category-grid">
+        <a class="category-card" href="#electronics"><span>🎧</span><b>Electronics</b></a>
+        <a class="category-card" href="#fashion"><span>👟</span><b>Fashion</b></a>
+        <a class="category-card" href="#home"><span>🏠</span><b>Home</b></a>
+        <a class="category-card" href="#products"><span>⌚</span><b>Accessories</b></a>
+        <a class="category-card" href="#products"><span>📚</span><b>Books</b></a>
+        <a class="category-card" href="#products"><span>🎒</span><b>More</b></a>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="products">
+      <div class="section-heading"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Popular products</h2></div><a href="#products">View all →</a></div>
+      <div class="product-grid">
+        <article class="product-card" id="electronics">
+          <span class="discount">20% OFF</span>
+          <div class="product-image headphones" role="img" aria-label="Illustration of wireless headphones"><span>🎧</span></div>
+          <p class="product-category">Electronics</p><h3>Wireless Bluetooth Headphones</h3>
+          <div class="rating">★★★★☆ <small>(128)</small></div>
+          <p class="price">₹1,599 <del>₹1,999</del></p><p class="delivery-note">Free delivery</p>
+          <a class="buy-btn" href="#">View product</a>
+        </article>
+        <article class="product-card" id="fashion">
+          <span class="discount">25% OFF</span>
+          <div class="product-image shoes" role="img" aria-label="Illustration of sports shoes"><span>👟</span></div>
+          <p class="product-category">Fashion</p><h3>Everyday Sports Sneakers</h3>
+          <div class="rating">★★★★☆ <small>(96)</small></div>
+          <p class="price">₹1,499 <del>₹1,999</del></p><p class="delivery-note">Free delivery</p>
+          <a class="buy-btn" href="#">View product</a>
+        </article>
+        <article class="product-card" id="home">
+          <span class="discount">15% OFF</span>
+          <div class="product-image watch" role="img" aria-label="Illustration of a smart watch"><span>⌚</span></div>
+          <p class="product-category">Accessories</p><h3>Smart Fitness Watch</h3>
+          <div class="rating">★★★★★ <small>(214)</small></div>
+          <p class="price">₹2,549 <del>₹2,999</del></p><p class="delivery-note">Free delivery</p>
+          <a class="buy-btn" href="#">View product</a>
+        </article>
+        <article class="product-card">
+          <span class="discount">30% OFF</span>
+          <div class="product-image backpack" role="img" aria-label="Illustration of a backpack"><span>🎒</span></div>
+          <p class="product-category">Bags</p><h3>Classic Everyday Backpack</h3>
+          <div class="rating">★★★★☆ <small>(74)</small></div>
+          <p class="price">₹899 <del>₹1,299</del></p><p class="delivery-note">Free delivery</p>
+          <a class="buy-btn" href="#">View product</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="promo section-wrap">
+      <div><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h2>Upgrade your everyday.</h2><p>Discover useful picks for work, study and play.</p></div>
+      <a class="light-btn" href="#products">Explore collection →</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="back-top" href="#">Back to top ↑</a>
+    <div class="footer-content">
+      <div><h3>ShopKart</h3><p>Your everyday online shopping destination.</p></div>
+      <div><h4>Quick links</h4><a href="#products">Products</a><a href="#offers">Offers</a><a href="#home">Home</a></div>
+      <div><h4>Help</h4><a href="#">Contact us</a><a href="#">Shipping information</a><a href="#">Returns</a></div>
+    </div>
+    <p class="copyright">© 2027 ShopKart. Demo website for learning purposes.</p>
+  </footer>
+</body>
+</html>
